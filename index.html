@@ -261,7 +261,7 @@
 	<div class="now">
 		<span class="now__label"><span class="now__pulse" aria-hidden="true"></span>En ce moment</span>
 		<h2>Refonte de toutes les interfaces</h2>
-		<p>Les près de 400 écrans du serveur passent à une nouvelle identité visuelle : sombre, sobre, lisible, la même partout. Le menu F1 est terminé. On attaque le menu d'interaction, celui de la touche Alt.</p>
+		<p>Les près de 400 interfaces du serveur passent à une nouvelle identité visuelle : sombre, sobre, lisible, la même partout. Le menu F1 est terminé. On attaque le menu d'interaction, celui de la touche Alt.</p>
 	</div>
 
 	<section>
@@ -270,7 +270,7 @@
 			<li><span class="next__n">01</span><div><b>Menu d'interaction (Alt)</b><span>Le menu qui s'ouvre sur un joueur, un véhicule ou un objet, à la nouvelle charte.</span></div></li>
 			<li><span class="next__n">02</span><div><b>Icônes des menus</b><span>Des icônes propres et cohérentes à la place des emojis.</span></div></li>
 			<li><span class="next__n">03</span><div><b>Fenêtres communes</b><span>Confirmations, saisies de texte et notifications, utilisées partout dans le jeu.</span></div></li>
-			<li><span class="next__n">04</span><div><b>Tous les autres écrans</b><span>HUD, inventaire, téléphone, magasins, banque, écrans de métier… jusqu'au dernier.</span></div></li>
+			<li><span class="next__n">04</span><div><b>Toutes les autres interfaces (environ 190)</b><span>HUD, inventaire, téléphone, magasins, banque, écrans de métier… jusqu'à la dernière.</span></div></li>
 			<li><span class="next__n">05</span><div><b>SASP, la police de l'État</b><span>Une fois toutes les interfaces refaites : la première création de script.</span></div></li>
 		</ol>
 	</section>
@@ -296,33 +296,43 @@
 			<article>
 				<h3>Socle du serveur</h3>
 				<ul>
-					<li>Framework repris, réorganisé et renommé</li>
-					<li>Serveur de développement séparé de la production</li>
-					<li>Chaque modification testée en jeu</li>
+					<li>Framework de base repris, réorganisé et renommé Reborn, à notre nom</li>
+					<li>Serveur de développement à part, pour tout tester sans toucher au vrai serveur</li>
+					<li>Chaque modification est testée en jeu avant d'être validée, avec un journal de tout ce qui change</li>
+					<li>Toutes les séries de tests en jeu réussies, sans erreur</li>
 				</ul>
 			</article>
 			<article>
 				<h3>Sécurité</h3>
 				<ul>
-					<li>Les actions sensibles sont vérifiées par le serveur, plus par le jeu du joueur</li>
-					<li>Achats, argent et objets contrôlés de bout en bout</li>
-					<li>Intérieurs et instances gérés par le serveur</li>
-				</ul>
+					<li>Le serveur ne fait plus confiance au jeu du joueur : c'est lui qui décide et qui vérifie</li>
+					<li>Magasins, paiements par carte et magasins de vêtements contrôlés par le serveur</li>
+					<li>Véhicules et clés, gilets pare-balles et missions illégales revérifiés par le serveur</li>
+					<li>Logements, cambriolages et création de personnage : l'entrée et la sortie sont décidées par le serveur</li>				</ul>
 			</article>
 			<article>
 				<h3>Économie</h3>
 				<ul>
-					<li>Paie des entreprises par virement</li>
-					<li>Fin des chèques</li>
+					<li>Paie des employés par virement, depuis le compte de l'entreprise, une fois par semaine</li>
+					<li>Les chèques sont retirés du jeu, aide de la mairie comprise</li>
 					<li>Aucun revenu automatique : l'argent se gagne en jeu</li>
 				</ul>
 			</article>
 			<article>
 				<h3>Suivi des actions</h3>
 				<ul>
-					<li>Les opérations importantes sont enregistrées</li>
-					<li>Outils de recherche pour le staff</li>
-					<li>Nettoyage automatique des vieux enregistrements, prêt</li>
+					<li>Plus de 500 types d'actions enregistrés : argent, objets, administration, métiers…</li>
+					<li>Recherches toutes prêtes pour le staff : qui a donné quoi, à qui et quand</li>
+					<li>Nettoyage automatique des vieux enregistrements prêt, les plus importants étant gardés plus longtemps</li>
+				</ul>
+			</article>
+			<article>
+				<h3>Interface</h3>
+				<ul>
+					<li>Inventaire complet des près de 400 interfaces du serveur</li>
+					<li>Nouvelle charte graphique : couleurs, polices, règles, embarquées dans le jeu</li>
+					<li>Menu F1 refait : tous les menus du jeu changent d'un coup</li>
+					<li>Page d'aperçu pour voir chaque retouche en direct, sans relancer le serveur</li>
 				</ul>
 			</article>
 		</div>
